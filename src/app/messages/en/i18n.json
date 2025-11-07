@@ -5,7 +5,7 @@
     },
     "heroSection": {
         "error": "Error! Please Check you URL again.",
-        "h1": "Winwin Jahad sama Wawan",
+        "h1": "Wiwin(uim) Jahad sama Wawan",
         "button": "Dong Dot",
         "placeholder": "URL"
     },
@@ -64,4 +64,5 @@
         "question4": "DOWNLOAD SUNO SONG",
         "answer4": "Once you press the button, in a couple of seconds you will this song will download via your browser and stored in your default download folder."
     }
+
 }
